@@ -92,6 +92,17 @@ class Deal:
         deal.validate_deck_integrity()
         return deal
 
+    def to_dict(self) -> Dict:
+        """将 Deal 转换为字典格式。"""
+        return {
+            "hands": {
+                p: self.hands[p].to_sorted_strings()
+                for p in PLAYERS
+            },
+            "trump": self.trump,
+            "leader": self.leader,
+        }
+
     def validate_deck_integrity(self) -> None:
         seen = set()
         total = 0
