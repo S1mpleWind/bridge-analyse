@@ -22,10 +22,23 @@
 
 ## 运行方式
 
-1. 安装依赖
-   - pip install -r requirements.txt
-2. 启动应用
-   - streamlit run app.py
+### 方案 1: Streamlit 图形界面
+```bash
+uv run streamlit run app.py
+```
+在浏览器中输入四家手牌和将牌、首攻方，然后点击按钮出牌。
+
+### 方案 2: 命令行交互式
+```bash
+uv run python cli.py
+```
+在终端中逐步输入四家手牌和将牌信息，然后按提示出牌。
+
+### 方案 3: 命令行自动演示（无交互）
+```bash
+uv run python demo.py
+```
+自动演示一个预设牌局的完整流程，无需任何用户输入。
 
 ## 文本输入格式
 
